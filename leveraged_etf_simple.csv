@@ -16,10 +16,10 @@ ADBG,Leverage Shares 2X Long ADBE Daily ETF,Adobe Inc.,ADBE,2x,long
 ADBU,Direxion Daily ADBE Bull 2X ETF,Adobe Inc,ADBE,2x,long
 ADIU,Leverage Shares 2X Long ADI Daily ETF,"Analog Devices, Inc",ADI,2x,long
 AEHG,Leverage Shares 2X Long AEHR Daily ETF,Aehr Test Systems,AEHR,2x,long
-AFRU,T-REX 2X Long AFRM Daily Target ETF,"Affirm Holdings, Inc",AFRM,2x,long
 AGQ,ProShares Ultra Silver,Bloomberg Silver Subindex,BCOMSI,2x,long
 AIBD,Direxion Daily AI and Big Data Bear 2X Shares,Solactive US AI & Big Data Index,,2x,short
 AIBU,Direxion Daily AI and Big Data Bull 2X Shares,Solactive US AI & Big Data Index,,2x,long
+AIL,GraniteShares 2x Long Anthropic Daily ETF,"Anthropic, PBC",ANT,2x,long
 AIQD,MicroSectors -3x Short Artificial Intelligence (AI) ETNs,BITA AI Leaders Select NTR US Index,,3x,short
 AIQU,MicroSectors 3x Long Artificial Intelligence (AI) ETNs,BITA AI Leaders Select NTR US Index,,3x,long
 AKAL,T-REX 2X Long AKAM Daily Target ETF,"Akamai Technologies, Inc",AKAM,2x,long
@@ -43,7 +43,19 @@ AMZO,Tradr 2X Short AMZN Daily ETF,Amazon.com Inc,AMZN,2x,short
 AMZU,Direxion Daily AMZN Bull 2X Shares,Amazon.com Inc,AMZN,2x,long
 AMZW,AMZN WeeklyPayâ¢ ETF,Amazon.com Inc,AMZN,1.2x,long
 AMZZ,GraniteShares 2x Long AMZN Daily ETF,Amazon.com Inc,AMZN,2x,long
+ANDD,Leverage Shares 2X Short Anthropic Daily ETF,"Anthropic, PBC",ANT,2x,short
 ANEL,Defiance Daily Target 2x Long ANET ETF,"Arista Networks, Inc.",ANET,2x,long
+ANS,GraniteShares 2x Short Anthropic Daily ETF,"Anthropic, PBC",ANT,2x,short
+ANSS,Leverage Shares 1X Short Anthropic Daily ETF,"Anthropic, PBC",ANT,1x,short
+ANTC,Defiance 2X ANT Long Daily ETF,"Anthropic, PBC",ANT,2x,long
+ANTD,Direxion Daily Anthropic Bear 2X ETF,"Anthropic, PBC",ANT,2x,short
+ANTO,Direxion Daily Anthropic Bull 2X ETF,"Anthropic, PBC",ANT,2x,long
+ANTQ,Defiance 2X ANT Short Daily ETF,"Anthropic, PBC",ANT,2x,short
+ANTT,Tradr 2X Long Anthropic Daily ETF,"Anthropic, PBC",ANT,2x,long
+ANTU,ProShares Ultra Anthropic,"Anthropic, PBC",ANT,2x,long
+ANTY,ProShares UltraShort Anthropic,"Anthropic, PBC",ANT,2x,short
+ANTZ,Tradr 2X Short Anthropic Daily ETF,"Anthropic, PBC",ANT,2x,short
+ANUU,Leverage Shares 2X Long Anthropic Daily ETF,"Anthropic, PBC",ANT,2x,long
 APHG,Leverage Shares 2X Long APH Daily ETF,Amphenol Corporation,APH,2x,long
 APHU,T-REX 2X Long APH Daily Target ETF,Amphenol Corporation,APH,2x,long
 APLX,Tradr 2X Long APLD Daily ETF,Applied Digital Corporation,APLD,2x,long
@@ -60,11 +72,10 @@ ASMU,Direxion Daily ASML Bull 2X ETF,ASML Holding NV,ASML,2x,long
 ASMZ,Corgi ASML 2x Daily ETF,ASML Holding,ASML,2x,long
 ASSX,T-REX 2X Long ASST Daily Target ETF,"Strive, Inc",ASST,2x,long
 ASTG,Leverage Shares 2X Long ASTS Daily ETF,AST SpaceMobile Inc,ASTS,2x,long
-ASTN,Defiance Daily Target 2X Short ASTS ETF,AST SpaceMobile Inc,ASTS,2x,short
 ASTT,Corgi ASTS 2x Daily ETF,AST SpaceMobile Inc,ASTS,2x,long
 ASTX,Tradr 2X Long ASTS Daily ETF,"AST SpaceMobile, Inc.",ASTS,2x,long
 ASTY,Defiance Daily Target 2X Long ASTS ETF,AST SpaceMobile Inc,ASTS,2x,long
-ASUP,T-REX 2X Long ASTS Daily Target ETF,AST SpaceMobile Inc,ASTS,2x,long
+ATHX,2x Anthropic ETF,"Anthropic, PBC",ANT,2x,long
 AVAZ,2x Avalanche (AVAX) ETF by Volatility Shares,AVAX/USD,,2x,long
 AVGC,Corgi AVGO 2x Daily ETF,Broadcom,AVGO,2x,long
 AVGG,Leverage Shares 2x Long AVGO Daily ETF,Broadcom Inc.,AVGO,2x,long
@@ -146,6 +157,7 @@ CIFC,Corgi CIFR 2x Daily ETF,Cipher Digital Inc,CIFR,2x,long
 CIFG,Leverage Shares 2X Long CIFR Daily ETF,Cipher Mining Inc,CIFR,2x,long
 CIFU,T-REX 2X Long CIFR Daily Target ETF,Cipher Mining Inc,CIFR,2x,long
 CIR,Corgi CRCL 2x Daily ETF,Circle Internet Group,CRCL,2x,long
+CLAU,T-REX 2X Long Anthropic Daily Target ETF,"Anthropic, PBC",ANT,2x,long
 CLSX,Tradr 2X Long CLSK Daily ETF,"CleanSpark, Inc",CLSK,2x,long
 COHC,Corgi COHR 2x Daily ETF,Coherent Corp,COHR,2x,long
 COHH,Leverage Shares 2X Long COHR Daily ETF,Coherent Corp.,COHR,2x,long
@@ -158,7 +170,6 @@ COIX,Corgi COIN 2x Daily ETF,Coinbase Global,COIN,2x,long
 CONI,GraniteShares 2x Short COIN Daily ETF,Coinbase Global Inc.,COIN,2x,short
 CONL,GraniteShares 2x Long Coin ETF,Coinbase Global Inc,,2x,long
 CONX,Direxion Daily COIN Bull 2X ETF,Coinbase Global Inc,COIN,2x,long
-COPZ,Defiance Daily Target 2x Long Copper ETF,Global X Copper Miners ETF,COPX,2x,long
 CORD,T-REX 2X Inverse CRWV Daily Target ETF,"CoreWeave, Inc",CRWV,2x,short
 COSW,Roundhill COST WeeklyPay ETF,Costco Wholesale,COST,1.2x,long
 COTG,Leverage Shares 2X Long COST Daily ETF,Costco Wholesale,COST,2x,long
@@ -250,7 +261,6 @@ FAZ,Direxion Daily Financial Bear 3x Shares,S&P Financial Select Sector,,3x,shor
 FBL,GraniteShares 2x Long Meta ETF,Meta Platforms Inc,META,2x,long
 FBX,Corgi META 2x Daily ETF,Meta Platforms,META,2x,long
 FBYY,GraniteShares YieldBOOST META ETF,2x Long META Daily ETF,,variable,long
-FCXG,Leverage Shares 2X Long FCX Daily ETF,Freeport-McMoRan Inc,FCX,2x,long
 FDRX,Founder-Led 2X Daily ETF,Founder-Led Index,,2x,long
 FGRU,T-REX 2X Long FIGR Daily Target ETF,Figure Technology Solutions,FIGR,2x,long
 FIAT,YieldMax Short COIN Option Income Strategy ETF,Coinbase Global Inc,COIN,variable,short
@@ -282,12 +292,12 @@ GGLL,Direxion Daily GOOGL Bull 2x Shares,Alphabet Inc,GOOGL,2x,long
 GGLS,Direxion Daily GOOGL Bear 1X Shares,Alphabet Inc,GOOGL,1x,short
 GLDW,Roundhill Gold WeeklyPay ETF,SPDR Gold Trust,GLD,1.2x,long
 GLL,ProShares UltraShort Gold,Bloomberg Gold Subindex,BCOMGC,2x,short
+GLLD,MicroSectors Gold 3X Leveraged ETNs,Gold,XAUUSD,3x,long
 GLWG,Leverage Shares 2X Long GLW Daily ETF,Corning Inc.,GLW,2x,long
 GLX,Corgi GLXY 2x Daily ETF,Galaxy Digital,GLXY,2x,long
 GLXU,T-REX 2X Long GLXY Daily Target ETF,Galaxy Digital Holdings Ltd.,GLXY,2x,long
 GMEC,Corgi GME 2x Daily ETF,GameStop Corp.,GME,2x,long
 GMEU,T-REX 2X Long GME Daily Target ETF,GameStop Corp.,GME,2x,long
-GMMA,GammaRoad Market Navigation ETF,,,2x,
 GOGL,Corgi GOOGL 2x Daily ETF,Alphabet,GOOGL,2x,long
 GOOL,Leverage Shares 2X Long GOOGL Daily ETF,Alphabet,GOOGL,2x,long
 GOOW,GOOGL WeeklyPayâ¢ ETF,Alphabet Inc,GOOGL,1.2x,long
@@ -346,18 +356,12 @@ JPND,MicroSectors -3x Short Japan ETNs,iShares MSCI Japan ETF,EWJ,3x,short
 JPNU,MicroSectors 3x Long Japan ETNs,iShares MSCI Japan ETF,EWJ,3x,long
 JPUQF,JPMORGAN ETFS (IRELAND) ICAV US EQ PREMIUM INC ACT UCITS ETF USD DIS,,,2x,
 KATT,T-REX 2X Long PURR Daily Target ETF,Hyperliquid Strategies Inc,PURR,2x,long
-KBAB,KraneShares 2x Long BABA Daily ETF,Alibaba Group Holding Limited ADR,BABA,2x,long
-KBDU,KraneShares 2x Long BIDU Daily ETF,Baidu (ADR),BIDU,2x,long
-KEEX,Defiance Daily Target 2X Long KEEL ETF,Keel Infrastructure Corp,KEEL,2x,long
 KEYG,Leverage Shares 2X Long KEYS Daily ETF,Keysight Technologies,KEYS,2x,long
 KEYX,Corgi KEYS 2x Daily ETF,Keysight Technologies,KEYS,2x,long
 KGLD,Kurv Gold Enhanced Income ETF,Gold ETPs,,variable,long
-KJD,KraneShares 2x Long JD Daily ETF,"JD.com, Inc ADR",JD,2x,long
 KLAG,Leverage Shares 2x Long KLAC Daily ETF,KLA Corporation,KLAC,2x,long
-KMLI,KraneShares 2x Long MELI Daily ETF,"MercadoLibre, Inc.",,2x,long
 KOLD,ProShares UltraShort Bloomberg Natural Gas,Bloomberg Natural Gas Subindex,BCOMNG,2x,short
 KORU,Direxion Daily South Korea Bull 3x Shares,MSCI Korea 25-50,,3x,long
-KPDD,KraneShares 2x Long PDD Daily ETF,PDD Holdings Inc,,2x,long
 KRWX,Corgi South Korea 2x Daily ETF,iShares MSCI South Korea ETF,,2x,long
 KSLV,Kurv Silver Enhanced Income ETF,Silver ETPs,,variable,long
 KTUP,T-REX 2X Long KTOS Daily Target ETF,"Kratos Defense & Security Solutions, Inc",KTOS,2x,long
@@ -565,7 +569,6 @@ RAM,Roundhill T-REX 2X Long DRAM Daily Target ETF,Roundhill Memory ETF,DRAM,2x,l
 RAML,Leverage Shares 2X Long Memory Daily ETF,Roundhill Memory ETF,DRAM,2x,long
 RAMZ,T-REX 2X Inverse DRAM Daily Target ETF,Roundhill Memory ETF,DRAM,2x,short
 RBLU,T-REX 2X Long RBLX Daily Target ETF,Roblox Corp,RBLX,2x,long
-RCAX,Defiance Daily Target 2X Long RCAT ETF,Red Cat Holdings,RCAT,2x,long
 RDDC,Corgi RDDT 2x Daily ETF,"Reddit, Inc.",RDDT,2x,long
 RDTL,GraniteShares 2x Long RDDT Daily ETF,Reddit Inc.,RDDT,2x,long
 RDWU,T-REX 2X Long RDW Daily Target ETF,Redwire Corporation,RDW,2x,long
@@ -580,7 +583,6 @@ RGYY,GraniteShares YieldBoost RGTI ETF,2x Long RGTI Daily ETF,,variable,long
 RIOX,Defiance Daily Target 2X Long RIOT ETF,,RIOT,2x,long
 RIVC,Corgi RIVN 2x Daily ETF,"Rivian Automotive, Inc.",RIVN,2x,long
 RKLX,Defiance Daily Target 2X Long RKLB ETF,,RKLB,2x,long
-RKLZ,Defiance Daily Target 2x Short RKLB ETF,Rocket Lab Corporation,RKLB,2x,short
 RKX,Corgi RKLB 2x Daily ETF,Rocket Lab Corporation,RKLB,2x,long
 RMBC,Corgi RMBS 2x Daily ETF,Rambus,RMBS,2x,long
 RMBX,Tradr 2X Long RMBS Daily ETF,Rambus,RMBS,2x,long
@@ -603,7 +605,6 @@ SAA,ProShares Ultra SmallCap600,S&P SmallCap 600,,2x,long
 SARK,Tuttle Capital Short Innovation ETF,,,,short
 SBB,ProShares Short SmallCap600,S&P SmallCap 600,SML,1x,short
 SBIT,ProShares UltraShort Bitcoin ETF,Bitcoin,BTC,2x,short
-SBTU,T-REX 2X Long SBET Daily Target ETF,SharpLink Gaming,SBET,2x,long
 SCC,ProShares UltraShort Consumer Discretionary,S&P Consumer Discretionary Select Sector Index,SIXY,2x,short
 SCO,ProShares UltraShort Bloomberg Crude Oil,Bloomberg Commodity Balanced WTI Crude Oil Index,BCBCLI,2x,short
 SDD,ProShares UltraShort SmallCap600,S&P SmallCap 600,SML,2x,short
@@ -614,7 +615,6 @@ SEF,ProShares Short Financials,S&P Financial Select Sector Index,SIXM,1x,short
 SEMY,GraniteShares YieldBOOST Semiconductor ETF,ICESEMI Index,,variable,long
 SETH,ProShares Short Ether ETF,Bloomberg Ethereum Index,ETH,1x,short
 SH,ProShares Short S&P500,S&P 500Â®,SPX,1x,short
-SHNY,MicroSectors Gold 3X Leveraged ETNs,Gold,XAUUSD,3x,long
 SHPU,Direxion Daily SHOP Bull 2X ETF,"Shopify, Inc",,2x,long
 SHRT,Gotham Short Strategies ETF,,,,short
 SIJ,ProShares UltraShort Industrials,S&P Industrials Select Sector Index,IXI,2x,short
@@ -624,9 +624,7 @@ SJB,ProShares Short High Yield,Markit iBoxx $ Liquid High Yield Index,IBOXHY,1x,
 SK,Corgi SK hynix 2x Daily ETF,SK hynix Inc.,SKHY,2x,long
 SKDD,GraniteShares 2x Short SK Hynix Daily ETF,SK hynix Inc.,SKHY,2x,short
 SKF,ProShares UltraShort Financials,S&P Financial Select Sector Index,SIXM,2x,short
-SKHA,Tradr 2X Long SK hynix Daily ETF,SK hynix Inc,SKHY,2x,long
 SKHL,Direxion Daily SK Hynix Bull 2X Shares,SK hynix Inc,SKHY,2x,long
-SKHN,Tradr 2X Short SK hynix Daily ETF,SK hynix Inc,SKHY,2x,short
 SKHQ,Leverage Shares 2X Short Sk Hynix Daily ETF,SK hynix Inc,SKHY,2x,short
 SKHU,ProShares Ultra SK hynix,SK hynix Inc,SKHY,2x,long
 SKHX,Leverage Shares 2X Long SK Hynix Daily ETF,SK hynix Inc.,SKHY,2x,long
@@ -693,7 +691,6 @@ SSPC,Leverage Shares 2X Short SPCX Daily ETF,SpaceX (Space Exploration Technolog
 STLL,Leverage Shares 2x Long STRL Daily ETF,"Sterling Infrastructure, Inc.",STRL,2x,long
 STLU,"2x Stellar ETF by Volatility Shares,",Stellar Lumens,XLM,2x,long
 STMX,Leverage Shares 2X Long STM Daily ETF,STMicroelectronics N.V.,STM,2x,long
-STSM,Defiance Daily Target 2X Short TSM ETF,Taiwan Semiconductor Manufacturing Co.,TSM,2x,short
 STXL,Defiance Daily Target 2x Long STX ETF,Seagate Technology Holdings plc,STX,2x,long
 STXU,Leverage Shares 2X Long STX Daily ETF,Seagate Technology Holdings plc,STX,2x,long
 STXX,Tradr 2X Long STX Daily ETF,Seagate Technology Holdings plc,STX,2x,long
@@ -720,7 +717,6 @@ TEMT,Tradr 2X Long TEM Daily ETF,Tempus AI Inc.,TEM,2x,long
 TERC,Corgi TER 2x Daily ETF,Teradyne,TER,2x,long
 TERG,Leverage Shares 2X Long TER Daily ETF,"Teradyne, Inc.",TER,2x,long
 TESC,Corgi TSLA 2x Daily ETF,Tesla,TSLA,2x,long
-TEUP,T-REX 2X Long TE Daily Target ETF,T1 Energy Inc,TE,2x,long
 TEXU,Direxion Daily Energy Top 5 Bull 2X ETF,S&P 500 Energy (Sector) Top 5 Equal Capped Index,,2x,long
 TIPD,Northern Trust TIPS Index Fund,,,,
 TMF,Direxion Daily 20+ Year Treasury Bull 3X Shares,ICE U.S. Treasury 20+ Year Bond Index,TYX,3x,long
@@ -735,7 +731,6 @@ TQQQ,ProShares UltraPro QQQ,Nasdaq-100 Index,QQQ,3x,long
 TQQY,GraniteShares YieldBOOST QQQ ETF,Invesco QQQ Trust (Nasdaq-100 exposure),QQQ,variable,long
 TSDD,GraniteShares 2x Short Tesla Daily ETF,Tesla Inc,TSLA,2x,short
 TSEG,Leverage Shares 2X Long TSEM Daily ETF,Tower Semiconductor,TSEM,2x,long
-TSEU,Tradr 2X Long TSEM Daily ETF,Tower Semiconductor,TSEM,2x,long
 TSL,GraniteShares 1.25x Long TSLA ETF,Tesla Inc,TSLA,1.25x,long
 TSLG,Leverage Shares 2X Long TSLA Daily ETF,,,2x,long
 TSLI,ProShares Ultra TSLA,Tesla Inc,TSLA,2x,long
@@ -779,10 +774,8 @@ UCC,ProShares Ultra Consumer Discretionary,S&P Consumer Discretionary Select Sec
 UCO,ProShares Ultra Bloomberg Crude Oil,Bloomberg Commodity Balanced WTI Crude Oil Index,BCBCLI,2x,long
 UCOP,ProShares Ultra Copper K-1 Free ETF,Copper,,2x,long
 UCTX,Corgi UCTT 2x Daily ETF,Ultra Clean Holdings,UCTT,2x,long
-UCYB,ProShares Ultra Nasdaq Cybersecurity,Nasdaq CTA Cybersecurity Index,NQCYBRT,2x,long
 UDN,Invesco DB US Dollar Index Bearish Fund,USDX futures contracts,,1x,short
 UDOW,ProShares UltraPro Dow30,Dow Jones Industrial Average,INDU,3x,long
-UECG,Leverage Shares 2x Long UEC Daily ETF,Uranium Energy Corp,UEC,2x,long
 UGE,ProShares Ultra Consumer Staples,S&P Consumer Staples Select Sector Index,SIXR,2x,long
 UGL,ProShares Ultra Gold,Bloomberg Gold Subindex,BCOMGC,2x,long
 UGLD,Direxion Daily Gold Bull 2X ETF,SPDR GOLD SHARES SWAP,,2x,long
@@ -829,7 +822,6 @@ UXI,ProShares Ultra Industrials,S&P Industrials Select Sector Index,SIXI,2x,long
 UXRP,ProShares Ultra XRP ETF,Bloomberg XRP Index,XRP,2x,long
 UYG,ProShares Ultra Financials,S&P Financial Select Sector Index,IXM,2x,long
 UYM,ProShares Ultra Materials,S&P Materials Select Sector Index,IXB,2x,long
-VALG,Leverage Shares 2X Long VALE Daily ETF,Vale S.A (ADR),VALE,2x,long
 VELL,Defiance Daily Target 2X Long VELO ETF,"Velo3D, Inc",VELO,2x,long
 VIAG,Leverage Shares 2X Long VIAV Daily ETF,Viavi Solutions,VIAV,2x,long
 VIXY,ProShares VIX Short-Term Futures ETF,,,,short
@@ -920,5 +912,6 @@ YCS,ProShares UltraShort Yen,Yen/US Dollar,YEN,2x,short
 YINN,Direxion Daily FTSE China Bull 3x Shares,FTSE China 50,,3x,long
 YSPY,GraniteShares YieldBOOST SPY ETF,SPY ETF,SPY,variable,long
 YXI,ProShares Short FTSE China 50,FTSE China 50 Index,XIN0I,1x,short
+ZECX,2x ZCSH ETF,The Zcash ETF,ZCSH,2x,long
 ZSL,ProShares UltraShort Silver,Bloomberg Silver Subindex,BCOMSI,2x,short
 ZVOL,Volatility Premium Plus ETF,S&P 500 VIX Mid Term Futures Inverse Daily Index (Excess Return),,1x,long
